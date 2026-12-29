@@ -13,7 +13,7 @@ static class Setup
     public const string Build = "11f64f2adfb3"; // the game version the mods were tested on
     const string ReadMe = "READ ME.txt", OldReadMe = "READ ME - testers.txt", Licences = "Licences.txt";
     public static readonly Mod[] Mods = Text("mods.txt").Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries).Select(l => l.Split('|')).Select(p => new Mod { Id = p[0], Name = p[1], Version = p[2], Folder = p[3], Dll = p[4], Pack = p[5], PackPrefix = p[6], Size = long.Parse(p[7]) }).ToArray();
-    public static readonly string Title = Text("title.txt").Trim();
+    public static readonly string Title = Text("title.txt").Trim(), Notice = Text("notice.txt").Trim(); // the notice the game's licence asks every mod to show
     public class Stop : Exception { public Stop(string m) : base(m) { } }
     static Stream Res(string n) { var s = Assembly.GetExecutingAssembly().GetManifestResourceStream(n); if (s == null) throw new Stop("This setup file is damaged. Download it again."); return s; }
     static string Text(string n) { using (var r = new StreamReader(Res(n))) return r.ReadToEnd(); }
@@ -76,7 +76,7 @@ static class Setup
             if (m.Pack != "") Put(m.Id + ".nobp", Path.Combine(dir, m.Pack), say); Put(m.Id + ".dll", Path.Combine(dir, m.Dll), say);
             foreach (var f in Directory.GetFiles(dir)) if (IsPack(m, f) && !Same(Path.GetFileName(f), m.Pack)) { File.Delete(f); say("  older version removed: " + Path.GetFileName(f)); }
             if (File.Exists(Path.Combine(dir, OldReadMe))) File.Delete(Path.Combine(dir, OldReadMe));
-            File.WriteAllText(Path.Combine(dir, ReadMe), Text(m.Id + ".txt")); File.WriteAllText(Path.Combine(dir, Licences), Text("licences.txt"));
+            File.WriteAllText(Path.Combine(dir, ReadMe), Text(m.Id + ".txt").TrimEnd() + "\r\n\r\nNOTICE\r\n" + Notice + "\r\n"); File.WriteAllText(Path.Combine(dir, Licences), Text("licences.txt"));
         }
         say(""); say("Done. Start Nuclear Option as usual.");
     }
@@ -106,8 +106,9 @@ static class Setup
             catch (Exception e) { log.Add(Why(e)); code = 1; }
             if (a.Length > 2) File.WriteAllLines(a[2], log); return code;
         }
-        Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false); var w = new Window();
-        if (a.Length == 2 && a[0] == "/picture") { w.Show(); Application.DoEvents(); using (var b = new Bitmap(w.Width, w.Height)) { w.DrawToBitmap(b, new Rectangle(Point.Empty, w.Size)); b.Save(a[1]); } return 0; }
+        Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false); Form w = new Window();
+        if (a.Length == 3 && a[0] == "/picture") w = new NoticeWindow(); // /picture "file" notice: the notice window instead
+        if (a.Length >= 2 && a[0] == "/picture") { w.Show(); Application.DoEvents(); using (var b = new Bitmap(w.Width, w.Height)) { w.DrawToBitmap(b, new Rectangle(Point.Empty, w.Size)); b.Save(a[1]); } return 0; }
         Application.Run(w); return 0;
     }
 }
@@ -124,7 +125,9 @@ class Window : Form
         path = new TextBox { Text = Setup.Find(), Location = new Point(16, y), Width = 480 }; browse = new Button { Text = "Browse...", Location = new Point(504, y - 2), Size = new Size(100, 29) }; y += 38;
         install = new Button { Text = "Install", Location = new Point(16, y), Size = new Size(140, 36) }; remove = new Button { Text = many ? "Remove ticked mods" : "Remove the mod", Location = new Point(164, y), Size = new Size(170, 36) }; y += 48;
         log = new TextBox { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, Location = new Point(16, y), Size = new Size(588, 230), BackColor = SystemColors.Window, Text = path.Text == "" ? "The game was not found. Choose the folder that holds NuclearOption.exe." : "Game found. Ready to install." };
-        ClientSize = new Size(620, y + 246); Controls.AddRange(new Control[] { path, browse, install, remove, log }); AcceptButton = install;
+        var note = new LinkLabel { Text = "Unofficial community mod, not affiliated with or endorsed by Shockfront Studios Pty Ltd. Full notice", Font = new Font("Segoe UI", 8.5f), Location = new Point(16, y + 238), AutoSize = true }; note.LinkArea = new LinkArea(note.Text.Length - 11, 11);
+        note.LinkClicked += (s, e) => { using (var n = new NoticeWindow()) n.ShowDialog(this); };
+        ClientSize = new Size(620, y + 266); Controls.AddRange(new Control[] { path, browse, install, remove, log, note }); AcceptButton = install;
         browse.Click += (s, e) => { using (var d = new FolderBrowserDialog { Description = "Choose the folder that holds NuclearOption.exe" }) if (d.ShowDialog(this) == DialogResult.OK) path.Text = d.SelectedPath; };
         install.Click += (s, e) => Go(Setup.Install); remove.Click += (s, e) => Go(Setup.Remove); FormClosing += (s, e) => { if (busy) e.Cancel = true; };
     }
@@ -134,5 +137,16 @@ class Window : Form
         var mods = ticks.Count == 0 ? Setup.Mods : ticks.Where(c => c.Checked).Select(c => (Mod)c.Tag).ToArray(); Lock(true); log.Text = ""; var g = path.Text.Trim().Trim('"');
         Action<string> say = x => BeginInvoke((Action)(() => log.AppendText(x + "\r\n")));
         new Thread(() => { try { job(g, mods, say); } catch (Exception e) { say(""); say(Setup.Why(e)); } BeginInvoke((Action)(() => Lock(false))); }) { IsBackground = true }.Start();
+    }
+}
+// The notice the game's licence asks every mod to show, in full.
+class NoticeWindow : Form
+{
+    public NoticeWindow()
+    {
+        AutoScaleMode = AutoScaleMode.Dpi; AutoScaleDimensions = new SizeF(96, 96); Text = "Notice"; Font = new Font("Segoe UI", 9.5f); FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = false; MinimizeBox = false; ShowInTaskbar = false; StartPosition = FormStartPosition.CenterParent;
+        var t = new Label { Text = Setup.Notice, Font = Font, Location = new Point(16, 14), AutoSize = true, MaximumSize = new Size(488, 0) }; int h = t.GetPreferredSize(new Size(488, 0)).Height;
+        var ok = new Button { Text = "Close", Location = new Point(404, h + 28), Size = new Size(100, 30), DialogResult = DialogResult.OK };
+        ClientSize = new Size(520, h + 72); Controls.AddRange(new Control[] { t, ok }); AcceptButton = ok; CancelButton = ok;
     }
 }

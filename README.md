@@ -1,6 +1,8 @@
 # Matt's Nuclear Option Mods
 
-Helicopters and infantry for [Nuclear Option](https://store.steampowered.com/app/2168680/). Pick one download from the **Releases** page:
+Helicopters and infantry for [Nuclear Option](https://store.steampowered.com/app/2168680/). Unofficial community mods, not made or endorsed by Shockfront Studios: see the [notice](#notice) below.
+
+Pick one download from the **Releases** page:
 
 | Download | What you get |
 |---|---|
@@ -30,4 +32,10 @@ The files are not signed, so Windows may warn about an unknown publisher. `SHA25
 
 Open an issue here. Attach `BepInEx\LogOutput.log` from the game folder, saved before you start the game again.
 
-BepInEx (LGPL 2.1) and Blueprinter (MIT) are made by others; see `installer/licences.txt`. These are fan-made mods, not affiliated with the makers of Nuclear Option.
+BepInEx (LGPL 2.1) and Blueprinter (MIT) are made by others; see `installer/licences.txt`.
+
+## Notice
+
+This project is an unofficial community modification and is not affiliated with, sponsored by, or endorsed by Shockfront Studios Pty Ltd. Original Nuclear Option assets, vehicle designs, audio, and code are Copyright Shockfront Studios Pty Ltd 2026. All rights reserved. Nuclear Option, the Nuclear Option logo, Shockfront Studios, the Shockfront Studios logo, and all associated logos, illustrations, images, names, vehicles, aircraft, locations, weapons, characters, and the distinctive likeness thereof, are either ® or ™, and/or © Shockfront Studios Pty Ltd, variably registered around the world. Developed and published by Shockfront Studios Pty Ltd. All other trademarks, logos, and copyrights are property of their respective owners.
+
+The mods are free. The helicopter models, textures and sounds in them are our own work; everything else they use comes from your own copy of the game.

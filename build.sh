@@ -12,7 +12,7 @@ make(){ # file name, window title, version, mods...
   echo "using System.Reflection; [assembly: AssemblyTitle(\"$title\")] [assembly: AssemblyProduct(\"$title\")] [assembly: AssemblyVersion(\"$ver.0\")] [assembly: AssemblyFileVersion(\"$ver.0\")]" > "$w/Info.cs"
   { echo "-nologo -noconfig -nostdlib -target:winexe -platform:x64 -optimize -langversion:7.3 -out:$w/new.exe"
     for x in mscorlib System System.Core System.Drawing System.Windows.Forms System.IO.Compression System.IO.Compression.FileSystem; do echo "-r:\"$F/$x.dll\""; done
-    for x in "${r[@]}" "$w/title.txt,title.txt" "$w/mods.txt,mods.txt" "installer/licences.txt,licences.txt" "$BLUEPRINTER,blueprinter.dll" "$BEPINEX,bepinex.zip"; do echo "-res:\"${x%,*}\",${x##*,}"; done
+    for x in "${r[@]}" "$w/title.txt,title.txt" "$w/mods.txt,mods.txt" "installer/licences.txt,licences.txt" "installer/notice.txt,notice.txt" "$BLUEPRINTER,blueprinter.dll" "$BEPINEX,bepinex.zip"; do echo "-res:\"${x%,*}\",${x##*,}"; done
     echo installer/Setup.cs; echo "$w/Info.cs"; } > "$w/a.rsp"
   "$CSC" "@$w/a.rsp" && mv -f "$w/new.exe" "out/$name.exe" && rm -rf "$w" && echo "built $name.exe $(stat -c %s "out/$name.exe")" || { echo "FAILED $name"; return 1; }
 }
