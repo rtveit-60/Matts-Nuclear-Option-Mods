@@ -28,6 +28,15 @@ The files are not signed, so Windows may warn about an unknown publisher. `SHA25
 - Tested on Nuclear Option 0.35.4. A game update can break the mods.
 - Infantry is single player only for now.
 
+## Roadmap
+
+| Future content |
+|---|
+| CH-77 FARP Loadouts |
+| Vehicle Sling Loading |
+| New Airframe |
+| AI Wingmen and Command Framework |
+
 ## Problems
 
 Open an issue here. Attach `BepInEx\LogOutput.log` from the game folder, saved before you start the game again.
