@@ -1,0 +1,42 @@
+MATT'S LIGHTWEIGHT INFANTRY OVERHAUL 0.3.0 FOR NUCLEAR OPTION
+
+Single player only: infantry does not work in multiplayer yet.
+Works with the game's own UH-90 Ibis. The H-84 Black Knight and H-77 Rook are separate mods and carry squads too.
+
+HOW TO TRY IT
+1. Start a single-player mission.
+2. Take a UH-90 Ibis, or an H-84 or H-77 if you have those mods. Put a squad in a troop slot:
+   - Special Forces: hunts discovered or lased units, sets demolition charges on factories.
+   - Assault: goes for the nearest enemy airfield and tries to take it.
+   - Defense: guards an airfield or ambushes a road, with anti-aircraft missiles. At most 4 squads per airfield.
+3. Fly away from the airfield you started from. If you are too close, a message says how much further to go.
+4. Land and hold still, select the troops and press fire. With ropes on the aircraft, you can put the ropes out and hover steadily instead.
+5. Stay until it says "All troops out", then leave. The squad guards the spot until you have gone, then starts its mission.
+
+NEW IN INFANTRY 0.3.0
+- Pickup: a squad asks to be fetched when it is out of missiles and charges, badly hurt, or has nothing left to do. Its symbol on the map and the HUD then pulses.
+  1. Take "Empty Seats (pickup)" in the troop slot.
+  2. Fly to the squad. When you come near it marks the spot: red smoke by day, green chem lights by night.
+  3. Land close by in the open, not on a roof, and hold still until it says they are aboard.
+  4. Land at an airfield of your side and they get out by themselves, or press fire to let them out somewhere else. They keep the ammunition they had left.
+  Leave early and the men still outside ask again. If nobody comes for 10 minutes they walk to the nearest airfield of your side.
+- The men climb in properly: over the sill, onto the edge of the MH-84's doors, or up the ramp.
+- Squads have military map symbols, and your side is always blue.
+- Squads use cover, move by bounds and cover each other while they attack. Squads of one side work together, also when different aircraft dropped them.
+
+KNOWN PROBLEMS
+- A squad put down on a roof cannot get off it.
+- Ibis with two squads: the second squad may not get out.
+- The men do not make a throwing motion yet when they mark the landing spot.
+
+SETTINGS
+After the first start: BepInEx\config\no.infantry.cfg
+
+REPORTING A PROBLEM
+Before you start the game again, save this file from the game folder (it is overwritten at each start):
+  BepInEx\LogOutput.log
+Send it with the aircraft and mission you used, and what happened.
+
+REMOVING
+Close the game, run the setup again and press the Remove button.
+BepInEx and Blueprinter stay, since other mods may need them.

@@ -1,0 +1,17 @@
+H-84 BLACK KNIGHT 0.8.0 FOR NUCLEAR OPTION
+
+Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads, also install Matt's Lightweight Infantry Overhaul.
+
+THE BLACK KNIGHTS (UH-84, HH-84, MH-84)
+- New ropes, 90 ft (27 m) long: hover at up to 80 ft (24 m).
+- Rivets and panel joints on every paint scheme.
+- A window gun without a target no longer fires along with the other one.
+
+REPORTING A PROBLEM
+Before you start the game again, save this file from the game folder (it is overwritten at each start):
+  BepInEx\LogOutput.log
+Send it with the aircraft and mission you used, and what happened.
+
+REMOVING
+Close the game, run the setup again and press the Remove button.
+BepInEx and Blueprinter stay, since other mods may need them.
