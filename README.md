@@ -32,10 +32,12 @@ The files are not signed, so Windows may warn about an unknown publisher. `SHA25
 
 | Future content |
 |---|
+| Multiplayer Functionality - In Progress |
 | CH-77 FARP Loadouts |
 | Vehicle Sling Loading |
 | New Airframe |
 | AI Wingmen and Command Framework |
+| Sandbox Campaign |
 
 ## Problems
 
