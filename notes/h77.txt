@@ -1,6 +1,6 @@
 H-77 ROOK 0.8.0 FOR NUCLEAR OPTION
 
-Two tandem-rotor helicopters: CH-77 and MH-77. To carry infantry squads, also install Matt's Lightweight Infantry Overhaul; the lines about squads need it.
+Two tandem-rotor helicopters: CH-77 and MH-77. To carry infantry squads, also install Matt's Lightweight Infantry Mod; the lines about squads need it.
 
 THE ROOKS (CH-77, MH-77)
 - Squads are 10 men. Each squad has its own loadout line, so you can mix types. The CH-77 carries three squads. The MH-77 carries two with the rear guns, or three without them.

@@ -1,4 +1,4 @@
-MATT'S LIGHTWEIGHT INFANTRY OVERHAUL 0.3.0 FOR NUCLEAR OPTION
+MATT'S LIGHTWEIGHT INFANTRY MOD 0.3.0 FOR NUCLEAR OPTION
 
 Single player only: infantry does not work in multiplayer yet.
 Works with the game's own UH-90 Ibis. The H-84 Black Knight and H-77 Rook are separate mods and carry squads too.

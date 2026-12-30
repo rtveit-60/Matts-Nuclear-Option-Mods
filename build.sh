@@ -8,7 +8,7 @@ make(){ # file name, window title, version, mods...
   for m in "$@"; do case $m in
     h84) echo "h84|H-84 Black Knight|$H84_V|BlackKnight|BlackKnight.dll|Black Knight_$H84_V.nobp|Black Knight_|$(stat -c %s "$H84_PACK")"; r+=("$H84_PACK,h84.nobp" "$H84_DLL,h84.dll");;
     h77) echo "h77|H-77 Rook|$H77_V|Rook|Rook.dll|Rook_$H77_V.nobp|Rook_|$(stat -c %s "$H77_PACK")"; r+=("$H77_PACK,h77.nobp" "$H77_DLL,h77.dll");;
-    infantry) echo "infantry|Matt's Lightweight Infantry Overhaul|$INF_V|Infantry|Infantry.dll|||$(stat -c %s "$INF_DLL")"; r+=("$INF_DLL,infantry.dll");; esac >> "$w/mods.txt"; r+=("notes/$m.txt,$m.txt"); done
+    infantry) echo "infantry|Matt's Lightweight Infantry Mod|$INF_V|Infantry|Infantry.dll|||$(stat -c %s "$INF_DLL")"; r+=("$INF_DLL,infantry.dll");; esac >> "$w/mods.txt"; r+=("notes/$m.txt,$m.txt"); done
   echo "using System.Reflection; [assembly: AssemblyTitle(\"$title\")] [assembly: AssemblyProduct(\"$title\")] [assembly: AssemblyVersion(\"$ver.0\")] [assembly: AssemblyFileVersion(\"$ver.0\")]" > "$w/Info.cs"
   { echo "-nologo -noconfig -nostdlib -target:winexe -platform:x64 -optimize -langversion:7.3 -out:$w/new.exe"
     for x in mscorlib System System.Core System.Drawing System.Windows.Forms System.IO.Compression System.IO.Compression.FileSystem; do echo "-r:\"$F/$x.dll\""; done
@@ -21,6 +21,6 @@ for t; do case $t in
   all) make Matts-Mod-Installer "Matt's Nuclear Option Mods" "$(date +%Y.%-m.%-d)" h84 h77 infantry || bad=1;;
   h84) make H-84-Black-Knight-Setup "H-84 Black Knight $H84_V" $H84_V h84 || bad=1;;
   h77) make H-77-Rook-Setup "H-77 Rook $H77_V" $H77_V h77 || bad=1;;
-  infantry) make Infantry-Overhaul-Setup "Matt's Lightweight Infantry Overhaul $INF_V" $INF_V infantry || bad=1;;
+  infantry) make Infantry-Mod-Setup "Matt's Lightweight Infantry Mod $INF_V" $INF_V infantry || bad=1;;
   *) echo "unknown: $t"; bad=1;; esac; done
 (cd out && sha256sum *.exe > SHA256SUMS.txt); exit $bad

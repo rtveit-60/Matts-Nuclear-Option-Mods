@@ -1,6 +1,6 @@
 H-84 BLACK KNIGHT 0.8.0 FOR NUCLEAR OPTION
 
-Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads, also install Matt's Lightweight Infantry Overhaul.
+Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads, also install Matt's Lightweight Infantry Mod.
 
 THE BLACK KNIGHTS (UH-84, HH-84, MH-84)
 - New ropes, 90 ft (27 m) long: hover at up to 80 ft (24 m).

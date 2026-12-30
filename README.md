@@ -9,7 +9,7 @@ Pick one download from the **Releases** page:
 | `Matts-Mod-Installer.exe` | All three mods in one installer. Tick the ones you want. |
 | `H-84-Black-Knight-Setup.exe` | H-84 Black Knight only: UH-84, HH-84 and MH-84 |
 | `H-77-Rook-Setup.exe` | H-77 Rook only: CH-77 and MH-77 |
-| `Infantry-Overhaul-Setup.exe` | Matt's Lightweight Infantry Overhaul only |
+| `Infantry-Mod-Setup.exe` | Matt's Lightweight Infantry Mod only |
 
 Each mod works on its own. To carry infantry squads in the H-84 or H-77, install the infantry mod too.
 
