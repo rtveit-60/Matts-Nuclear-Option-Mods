@@ -1,10 +1,10 @@
-MATT'S LIGHTWEIGHT INFANTRY MOD 0.7.1 FOR NUCLEAR OPTION
+MATT'S LIGHTWEIGHT INFANTRY MOD 0.8.2 FOR NUCLEAR OPTION
 
-Single player only: infantry does not work in multiplayer yet.
+Multiplayer: works when the host and every player have this same version. A player with an older version does not see what a 0.8.2 host does.
 Works with the game's own UH-90 Ibis. The H-84 Black Knight and H-77 Rook are separate mods and carry squads too.
 
 HOW TO TRY IT
-1. Start a single-player mission.
+1. Start a mission, alone or on a multiplayer server where everybody has this version.
 2. Take a UH-90 Ibis, or an H-84 or H-77 if you have those mods. Put a squad in a troop slot:
    - Special Forces: hunts discovered or lased units, sets demolition charges on factories.
    - Assault: goes for the nearest enemy airfield and tries to take it.
@@ -13,13 +13,31 @@ HOW TO TRY IT
 4. Land and hold still, select the troops and press fire. With ropes on the aircraft, you can put the ropes out and hover steadily instead.
 5. Stay until it says "All troops out", then leave. The squad guards the spot until you have gone, then starts its mission.
 
+NEW IN INFANTRY 0.8.2
+- Multiplayer. The squads live on the host; a player who joined flies the helicopter, lets squads out, picks them up, brings ammunition and wounded, and sees the men, the crates and the wounded as the host does. Everybody needs the same version.
+- Hoist pickup with the HH-84, for wounded where you cannot land:
+  1. Hover over the wounded and hold still at one height for 3 seconds. 30 m (100 ft) is best; the cable is 91 m (300 ft) long.
+  2. Two men of the squad carry him under the hook from up to 60 m away. If the squad has no two men left, you have to hover within 8 m of him.
+  3. The hook comes down, he is lifted to the door and the medics take him to a litter. From 100 ft the cable takes 12 seconds down and 20 seconds up.
+  4. Once he is on the hook the lift is finished whatever happens. Before that, leaving the hover breaks it off.
+  A squad that has to leave and finds no place for a helicopter to land goes to a spot under open sky and asks for a hoist. Needs Black Knight 0.14.0; setting: HoistPickup.
+- A wounded man now lives 15 minutes without help (was 10).
+- Helicopters flown by the computer choose where to land: Assault squads near an enemy airfield, Special Forces near the most valuable enemy unit your side knows of, Defense squads at an airfield of your own side near the enemy. They look for level ground out of sight of known enemies, fly round known air defences, come in on a steady approach, let the squad out and fly home in the same aircraft.
+- The computer's side can now use the H-84 and H-77 as transports, with every kind of squad.
+- The computer uses up to 32 squads per side (was 6).
+
+NOT YET IN MULTIPLAYER
+- Nobody has watched a multiplayer game with this version on screen yet: it is tested with hidden copies of the game.
+- Rewards paid to a pilot who joined are unchecked.
+- A player who joined sees the two carriers at a stretcher a moment before they have reached it.
+
 NEW IN INFANTRY 0.7.1
 - In the cabin the men look around, check their rifles and doze, and legs swing at the door edge. Near the ground everybody is awake.
 - The men get up and walk from their seats to the door or the rope instead of appearing there.
 - One man at a time in a door and on a rope; whoever is next takes the free side.
 
 NEW IN INFANTRY 0.6.0: MEDEVAC
-- A man hit by gunfire goes down wounded; a big explosion still kills. The squad fights on without him and asks for MEDEVAC when the fighting stops. A wounded man dies after 10 minutes if nobody fetches him.
+- A man hit by gunfire goes down wounded; a big explosion still kills. The squad fights on without him and asks for MEDEVAC when the fighting stops. A wounded man dies after 15 minutes if nobody fetches him (10 before 0.8.2).
 - With the HH-84 (room for two patients):
   1. Fly to the squad. It marks the spot with red smoke by day or green chem lights by night.
   2. Land within 250 m of the wounded, closer is better, and hold still. Two soldiers carry each man to the right door; one steps in and helps the medics load him.
@@ -59,6 +77,11 @@ NEW IN INFANTRY 0.3.0
 - Squads use cover, move by bounds and cover each other while they attack. Squads of one side work together, also when different aircraft dropped them.
 
 KNOWN PROBLEMS
+- If you had the mod before, your settings file keeps its old numbers: for the new ones set BleedMinutes = 15 and SquadsPerSide = 32 in BepInEx\config\no.infantry.cfg, or delete the file.
+- Computer pilots do not use the fast ropes yet (setting PilotsUseRopes, off).
+- A computer pilot sometimes stays on the ground after letting its squad out, or sets down again on its way home.
+- A squad that stays where it is with its wounded asks for MEDEVAC but not for a hoist.
+- Nobody hooks the stretcher on by hand: the carriers set it down under the hook and step back.
 - Assault teams sometimes get stuck on the way to an airfield.
 - A squad put down on a roof cannot get off it.
 - Ibis with two squads: the second squad may not get out.

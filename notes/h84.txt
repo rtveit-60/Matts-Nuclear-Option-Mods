@@ -1,8 +1,11 @@
-H-84 BLACK KNIGHT 0.13.0 FOR NUCLEAR OPTION
+H-84 BLACK KNIGHT 0.14.0 FOR NUCLEAR OPTION
 
 Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads or wounded, also install Matt's Lightweight Infantry Mod.
 
 THE BLACK KNIGHTS (UH-84, HH-84, MH-84)
+- New in 0.14.0: the HH-84's rescue hoist works (with the infantry mod 0.8.2). Hover over a wounded man, about 30 m (100 ft) up, and hold still: the hook goes down on its cable, he is lifted to the right door and the medics take him in. The MH-84 has the same hoist but does not use it yet.
+- New in 0.14.0: the computer's side can fly the UH-84 as a transport, and a "Troops, fast ropes" loadout is there for it.
+- Fixed: the hover hold of the H-84 could keep a computer pilot from taking off.
 - New in 0.13.0: a more detailed roof and deck, a new dash layout, folded maps, printed cards and water bottles in the cockpit.
 - New in 0.13.0: when a part is shot off, torn skin and structure show behind it, and the damage display has its own drawings.
 - Fixed: the end of a dropped rope turned pink once the aircraft was gone.

@@ -1,8 +1,10 @@
-H-77 ROOK 0.9.0 FOR NUCLEAR OPTION
+H-77 ROOK 0.9.1 FOR NUCLEAR OPTION
 
 Two tandem-rotor helicopters: CH-77 and MH-77. To carry infantry squads, also install Matt's Lightweight Infantry Mod; the lines about squads need it.
 
 THE ROOKS (CH-77, MH-77)
+- New in 0.9.1: the wheel brakes work on the ground.
+- New in 0.9.1: the computer's side can fly the Rooks as transports, and a "Troops, fast ropes" loadout is there for it.
 - New in 0.9.0, both Rooks:
   Landing gear with struts that move and torque links. Rear wheels turn on their struts.
   Damage: when an engine, the ramp or the MH-77's nose is shot off, torn skin, frames, pipes and wires show behind it.

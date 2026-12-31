@@ -7,7 +7,7 @@ make(){ # file name, window title, version, mods...
   local name=$1 title=$2 ver=$3; shift 3; local w=out/work_$name; rm -rf "$w"; mkdir -p "$w"; echo "$title" > "$w/title.txt"; : > "$w/mods.txt"; local r=() m
   for m in "$@"; do case $m in
     h84) echo "h84|H-84 Black Knight|$H84_V|BlackKnight|BlackKnight.dll|Black Knight_$H84_V.nobp|Black Knight_|$(stat -c %s "$H84_PACK")"; r+=("$H84_PACK,h84.nobp" "$H84_DLL,h84.dll");;
-    h77) echo "h77|H-77 Rook|$H77_V|Rook|Rook.dll|Rook_$H77_V.nobp|Rook_|$(stat -c %s "$H77_PACK")"; r+=("$H77_PACK,h77.nobp" "$H77_DLL,h77.dll");;
+    h77) echo "h77|H-77 Rook|$H77_V|Rook|Rook.dll|Rook_${H77_PACK_V:-$H77_V}.nobp|Rook_|$(stat -c %s "$H77_PACK")"; r+=("$H77_PACK,h77.nobp" "$H77_DLL,h77.dll");;
     infantry) echo "infantry|Matt's Lightweight Infantry Mod|$INF_V|Infantry|Infantry.dll|||$(stat -c %s "$INF_DLL")"; r+=("$INF_DLL,infantry.dll");; esac >> "$w/mods.txt"; r+=("notes/$m.txt,$m.txt"); done
   echo "using System.Reflection; [assembly: AssemblyTitle(\"$title\")] [assembly: AssemblyProduct(\"$title\")] [assembly: AssemblyVersion(\"$ver.0\")] [assembly: AssemblyFileVersion(\"$ver.0\")]" > "$w/Info.cs"
   { echo "-nologo -noconfig -nostdlib -target:winexe -platform:x64 -optimize -langversion:7.3 -out:$w/new.exe"
