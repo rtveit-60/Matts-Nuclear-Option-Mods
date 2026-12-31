@@ -1,11 +1,24 @@
-H-84 BLACK KNIGHT 0.8.0 FOR NUCLEAR OPTION
+H-84 BLACK KNIGHT 0.13.0 FOR NUCLEAR OPTION
 
-Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads, also install Matt's Lightweight Infantry Mod.
+Three helicopters: UH-84, HH-84 and MH-84. To carry infantry squads or wounded, also install Matt's Lightweight Infantry Mod.
 
 THE BLACK KNIGHTS (UH-84, HH-84, MH-84)
-- New ropes, 90 ft (27 m) long: hover at up to 80 ft (24 m).
+- New in 0.13.0: a more detailed roof and deck, a new dash layout, folded maps, printed cards and water bottles in the cockpit.
+- New in 0.13.0: when a part is shot off, torn skin and structure show behind it, and the damage display has its own drawings.
+- Fixed: the end of a dropped rope turned pink once the aircraft was gone.
+- US spelling in the aircraft lettering, livery names and descriptions.
+- The HH-84 is a medical helicopter. Its cabin has two litters, medical drawers and a monitor with moving traces. The crew is one crew chief and two flight medics.
+- The HH-84 carries wounded, up to two on litters (with the infantry mod). The flight medics help lift each litter in and out. The upper litter is filled first and the lower one is unloaded first.
+- While a patient is aboard the medics work on them for the whole flight. With nobody aboard the monitor shows "NO PATIENT" and the medics sit in their seats.
+- Stay on the ground until the litter is in or out: a lift takes about 10 seconds, plus the time the medics need to get ready.
+- The HH-84 is unarmed, with a red cross on both cabin doors and on the nose. Only the right cabin door opens: set "Cabin doors" on the loadout screen before flight.
+- The HH-84 no longer carries troops. Use the UH-84 or MH-84 for that.
+- Ropes are 90 ft (27 m) long: hover at up to 80 ft (24 m).
 - Rivets and panel joints on every paint scheme.
 - A window gun without a target no longer fires along with the other one.
+
+KNOWN PROBLEMS
+- HH-84: the medics' hands may touch or slightly pass into the litter poles, and the IV line brushes the upper patient for about a second.
 
 REPORTING A PROBLEM
 Before you start the game again, save this file from the game folder (it is overwritten at each start):

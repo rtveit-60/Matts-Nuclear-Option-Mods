@@ -1,4 +1,4 @@
-MATT'S LIGHTWEIGHT INFANTRY MOD 0.3.0 FOR NUCLEAR OPTION
+MATT'S LIGHTWEIGHT INFANTRY MOD 0.7.1 FOR NUCLEAR OPTION
 
 Single player only: infantry does not work in multiplayer yet.
 Works with the game's own UH-90 Ibis. The H-84 Black Knight and H-77 Rook are separate mods and carry squads too.
@@ -13,6 +13,40 @@ HOW TO TRY IT
 4. Land and hold still, select the troops and press fire. With ropes on the aircraft, you can put the ropes out and hover steadily instead.
 5. Stay until it says "All troops out", then leave. The squad guards the spot until you have gone, then starts its mission.
 
+NEW IN INFANTRY 0.7.1
+- In the cabin the men look around, check their rifles and doze, and legs swing at the door edge. Near the ground everybody is awake.
+- The men get up and walk from their seats to the door or the rope instead of appearing there.
+- One man at a time in a door and on a rope; whoever is next takes the free side.
+
+NEW IN INFANTRY 0.6.0: MEDEVAC
+- A man hit by gunfire goes down wounded; a big explosion still kills. The squad fights on without him and asks for MEDEVAC when the fighting stops. A wounded man dies after 10 minutes if nobody fetches him.
+- With the HH-84 (room for two patients):
+  1. Fly to the squad. It marks the spot with red smoke by day or green chem lights by night.
+  2. Land within 250 m of the wounded, closer is better, and hold still. Two soldiers carry each man to the right door; one steps in and helps the medics load him.
+  3. Wait for "Wounded man aboard, the medics have him". If it says more are coming, wait for those too. On the litters their time stands still.
+  4. Land at an airfield of your side and hold still. A team carries them out by itself.
+- With the UH-84, MH-84, Ibis or a Rook: take "Empty Seats (pickup)" and land near the squad the same way. The wounded man gets a seat, but his time keeps running, so fly straight to an airfield of your side. If the squad has nothing left to do, all of it comes aboard with him.
+
+NEW IN INFANTRY 0.5.0
+- Squads plan their way: round water, cliffs and known enemy weapons, and over bridges.
+- Special Forces with nothing to hunt go where they can watch the nearest enemy airbase or objective, and report what they see to your whole side. After 10 minutes they ask for a pickup.
+- Enemy airbases can have a Defense squad on them from the start.
+- Transport helicopters flown by the computer can drop Assault squads.
+- Reward: bring a squad home and you get score and funds for each man, if the squad was out for 5 minutes or more and you picked it up 3 km or more from where you land. Saved wounded count too.
+
+NEW IN INFANTRY 0.4.0
+- Ammunition: you can bring a squad new missiles, rockets, belts and demolition charges, and it carries on with its mission.
+  1. Take "Ammunition (3 squads)" in a troop slot. One load is enough for three squads. The UH-84, the MH-84 and the Ibis take it as well as the Rooks; a Rook with three troop slots can carry enough for nine squads.
+  2. Fly to a squad that asks for ammunition. As for a pickup, its symbol pulses and it marks the spot with red smoke by day or green chem lights by night.
+  3. Land in the open, up to about 300 m from the squad, and hold still.
+  4. Select the ammunition and press fire.
+     Black Knights: the crew pushes crates out of the side door, one for each squad nearby that needs it.
+     Rooks and Ibis: a pallet for three squads slides down the ramp by itself. On the Rooks the ramp chief steps aside first. Each press sends out one pallet.
+  5. Stay on the ground until it says the crates or the pallet are out. The squad walks over, fills up and goes on.
+- A squad that has run out now asks for "ammunition or pickup": bring either.
+- A squad with nothing to do also fills up if a crate lies close by.
+- Ammunition is for infantry only, not for vehicles.
+
 NEW IN INFANTRY 0.3.0
 - Pickup: a squad asks to be fetched when it is out of missiles and charges, badly hurt, or has nothing left to do. Its symbol on the map and the HUD then pulses.
   1. Take "Empty Seats (pickup)" in the troop slot.
@@ -25,12 +59,15 @@ NEW IN INFANTRY 0.3.0
 - Squads use cover, move by bounds and cover each other while they attack. Squads of one side work together, also when different aircraft dropped them.
 
 KNOWN PROBLEMS
+- Assault teams sometimes get stuck on the way to an airfield.
 - A squad put down on a roof cannot get off it.
 - Ibis with two squads: the second squad may not get out.
 - The men do not make a throwing motion yet when they mark the landing spot.
+- A helicopter on a roof cannot pick up a squad or supply it. The squad says that it cannot get to you. Land on open ground.
 
 SETTINGS
 After the first start: BepInEx\config\no.infantry.cfg
+Also there: how long a wounded man lives, the reward, how long Special Forces watch, and how many squads the computer uses.
 
 REPORTING A PROBLEM
 Before you start the game again, save this file from the game folder (it is overwritten at each start):
