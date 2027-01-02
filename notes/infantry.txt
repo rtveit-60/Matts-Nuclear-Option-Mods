@@ -1,6 +1,6 @@
-MATT'S LIGHTWEIGHT INFANTRY MOD 0.8.2 FOR NUCLEAR OPTION
+MATT'S LIGHTWEIGHT INFANTRY MOD 0.8.3 FOR NUCLEAR OPTION
 
-Multiplayer: works when the host and every player have this same version. A player with an older version does not see what a 0.8.2 host does.
+Multiplayer: works when the host and every player have this same version. A player with an older version does not see what a 0.8.3 host does.
 Works with the game's own UH-90 Ibis. The H-84 Black Knight and H-77 Rook are separate mods and carry squads too.
 
 HOW TO TRY IT
@@ -12,6 +12,9 @@ HOW TO TRY IT
 3. Fly away from the airfield you started from. If you are too close, a message says how much further to go.
 4. Land and hold still, select the troops and press fire. With ropes on the aircraft, you can put the ropes out and hover steadily instead.
 5. Stay until it says "All troops out", then leave. The squad guards the spot until you have gone, then starts its mission.
+
+NEW IN INFANTRY 0.8.3
+- No enemy Defense squads in Free Flight any more. On Ignus one stood on the other half of Feldspar International Airport and shot you down on take-off. The same goes for your own missions without objectives.
 
 NEW IN INFANTRY 0.8.2
 - Multiplayer. The squads live on the host; a player who joined flies the helicopter, lets squads out, picks them up, brings ammunition and wounded, and sees the men, the crates and the wounded as the host does. Everybody needs the same version.
